@@ -49,6 +49,7 @@ through tools
 
 'purge -age 20'
 
+delete files more than 20min
 
 
 
