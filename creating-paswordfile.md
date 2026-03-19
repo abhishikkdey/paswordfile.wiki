@@ -7,3 +7,15 @@
 'cp orapworcl orapwsha'
 
 <img width="640" height="358" alt="image" src="https://github.com/user-attachments/assets/da3effb3-c3e2-4dba-ac46-1a3caafb89d4" />
+
+# creating paswordfile
+
+first setting up environement
+
+<img width="449" height="78" alt="image" src="https://github.com/user-attachments/assets/790c29f9-6a49-487d-aa87-c4efec4a1904" />
+
+
+'orapwd file=orapwabhi entries=5'
+
+<img width="589" height="137" alt="image" src="https://github.com/user-attachments/assets/98cac397-ba1f-4b8a-8646-89280c624625" />
+
