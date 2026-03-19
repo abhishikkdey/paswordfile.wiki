@@ -21,7 +21,7 @@ first setting up environement
 
 # alert log file
 
-# 2 method to view alert log i.e manual and from tools i.e adrci
+## 2 method to view alert log i.e manual and from tools i.e adrci
 
 
 
