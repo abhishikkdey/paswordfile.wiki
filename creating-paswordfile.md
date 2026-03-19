@@ -23,5 +23,15 @@ first setting up environement
 
 ## 2 method to view alert log i.e manual and from tools i.e adrci
 
+### view alert log
+
+'show parameter dump;'
+
+<img width="758" height="223" alt="image" src="https://github.com/user-attachments/assets/79047f05-293b-4cf8-b558-aa1ffe7e5edd" />
+
+### information in alert log
+
+
+
 
 
