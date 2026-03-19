@@ -31,6 +31,12 @@ first setting up environement
 
 ### information in alert log
 
+through tools
+
+<img width="711" height="448" alt="image" src="https://github.com/user-attachments/assets/5252919b-66f6-4eeb-ac0a-7be332f939a6" />
+
+
+
 
 
 
