@@ -42,6 +42,7 @@ through tools
 
 <img width="468" height="234" alt="image" src="https://github.com/user-attachments/assets/29b09e28-9248-4794-87ca-44754ed3372a" />
 
+# copy of alert log
 
 <img width="716" height="123" alt="image" src="https://github.com/user-attachments/assets/6b6f5be0-668b-48c9-bc2f-601295da1cd8" />
 
