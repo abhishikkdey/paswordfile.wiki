@@ -19,3 +19,9 @@ first setting up environement
 
 <img width="589" height="137" alt="image" src="https://github.com/user-attachments/assets/98cac397-ba1f-4b8a-8646-89280c624625" />
 
+# alert log file
+
+# 2 method to view alert log i.e manual and from tools i.e adrci
+
+
+
