@@ -47,6 +47,8 @@ through tools
 <img width="716" height="123" alt="image" src="https://github.com/user-attachments/assets/6b6f5be0-668b-48c9-bc2f-601295da1cd8" />
 
 
+'purge -age 20'
+
 
 
 
